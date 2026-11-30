@@ -1,6 +1,6 @@
 ### About me
 
-Me love programming Me do programming 🤓
+Me love programming. Me do programming 🤓
 
 ### Stats
 
